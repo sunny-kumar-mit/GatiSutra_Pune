@@ -1,0 +1,16 @@
+Terminal 1 (Backend):
+
+powershell
+cd "c:\Users\Sunny\Desktop\GatiSutra\Gatisuta p1"
+python -m venv backend\venv
+backend\venv\Scripts\Activate.ps1
+pip install -r backend\requirements.txt
+Copy-Item backend\.env.example backend\.env
+python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+Terminal 2 (Frontend):
+
+powershell
+cd "c:\Users\Sunny\Desktop\GatiSutra\Gatisuta p1\frontend"
+npm install
+Copy-Item .env.example .env.local
+npm run dev
